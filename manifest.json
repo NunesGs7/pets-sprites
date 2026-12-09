@@ -1,5 +1,5 @@
 {
- "versao": 7,
+ "versao": 8,
  "quadro": 400,
  "especies": {
   "gato": {
@@ -39,9 +39,9 @@
     },
     "idle": {
      "arq": "gato/idle.webp",
-     "frames": 18,
+     "frames": 27,
      "cols": 8,
-     "fps": 11.2,
+     "fps": 16.8,
      "loop": true,
      "pausa": [
       4,
@@ -50,23 +50,23 @@
     },
     "comemorar": {
      "arq": "gato/comemorar.webp",
-     "frames": 9,
+     "frames": 27,
      "cols": 8,
-     "fps": 8.0,
+     "fps": 24.0,
      "loop": true
     },
     "comer": {
      "arq": "gato/comer.webp",
-     "frames": 18,
+     "frames": 27,
      "cols": 8,
-     "fps": 11.2,
+     "fps": 16.8,
      "loop": true
     },
     "dormir": {
      "arq": "gato/dormir.webp",
-     "frames": 18,
+     "frames": 27,
      "cols": 8,
-     "fps": 11.2,
+     "fps": 16.8,
      "loop": true,
      "pausa": [
       1,
@@ -113,9 +113,9 @@
     },
     "fome": {
      "arq": "gato/fome.webp",
-     "frames": 18,
+     "frames": 27,
      "cols": 8,
-     "fps": 11.2,
+     "fps": 16.8,
      "loop": true,
      "pausa": [
       3,
@@ -124,9 +124,9 @@
     },
     "triste": {
      "arq": "gato/triste.webp",
-     "frames": 18,
+     "frames": 27,
      "cols": 8,
-     "fps": 11.2,
+     "fps": 16.8,
      "loop": true,
      "pausa": [
       3,
