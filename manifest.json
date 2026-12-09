@@ -1,5 +1,5 @@
 {
- "versao": 10,
+ "versao": 13,
  "quadro": 400,
  "especies": {
   "gato": {
@@ -139,6 +139,96 @@
      "cols": 8,
      "fps": 20.0,
      "loop": true
+    },
+    "andar": {
+     "arq": "gato/andar.webp",
+     "frames": 25,
+     "cols": 8,
+     "fps": 16.7,
+     "loop": true,
+     "ancoras": {
+      "cabeca": [
+       [
+        200,
+        300,
+        0,
+        0.75,
+        0
+       ]
+      ],
+      "rosto": [
+       [
+        200,
+        300,
+        0,
+        0.75,
+        0
+       ]
+      ],
+      "pescoco": [
+       [
+        200,
+        300,
+        0,
+        0.75,
+        0
+       ]
+      ],
+      "tronco": [
+       [
+        200,
+        300,
+        0,
+        0.75,
+        0
+       ]
+      ]
+     }
+    },
+    "pular": {
+     "arq": "gato/pular.webp",
+     "frames": 49,
+     "cols": 8,
+     "fps": 36.0,
+     "loop": false,
+     "ancoras": {
+      "cabeca": [
+       [
+        200,
+        300,
+        0,
+        0.75,
+        0
+       ]
+      ],
+      "rosto": [
+       [
+        200,
+        300,
+        0,
+        0.75,
+        0
+       ]
+      ],
+      "pescoco": [
+       [
+        200,
+        300,
+        0,
+        0.75,
+        0
+       ]
+      ],
+      "tronco": [
+       [
+        200,
+        300,
+        0,
+        0.75,
+        0
+       ]
+      ]
+     }
     }
    },
    "escalaRef": 0.728,
