@@ -1,5 +1,5 @@
 {
- "versao": 8,
+ "versao": 9,
  "quadro": 400,
  "especies": {
   "gato": {
@@ -132,6 +132,13 @@
       3,
       7
      ]
+    },
+    "banho": {
+     "arq": "gato/banho.webp",
+     "frames": 50,
+     "cols": 8,
+     "fps": 20.0,
+     "loop": true
     }
    },
    "escalaRef": 0.728,
