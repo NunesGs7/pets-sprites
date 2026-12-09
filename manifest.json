@@ -1,5 +1,5 @@
 {
- "versao": 2,
+ "versao": 3,
  "quadro": 400,
  "especies": {
   "gato": {
@@ -39,9 +39,9 @@
     },
     "idle": {
      "arq": "gato/idle.webp",
-     "frames": 2,
-     "cols": 2,
-     "fps": 0.7,
+     "frames": 9,
+     "cols": 8,
+     "fps": 5.6,
      "loop": true
     }
    }
