@@ -1,5 +1,5 @@
 {
- "versao": 13,
+ "versao": 14,
  "quadro": 400,
  "especies": {
   "gato": {
@@ -191,6 +191,51 @@
      "cols": 8,
      "fps": 36.0,
      "loop": false,
+     "ancoras": {
+      "cabeca": [
+       [
+        200,
+        300,
+        0,
+        0.75,
+        0
+       ]
+      ],
+      "rosto": [
+       [
+        200,
+        300,
+        0,
+        0.75,
+        0
+       ]
+      ],
+      "pescoco": [
+       [
+        200,
+        300,
+        0,
+        0.75,
+        0
+       ]
+      ],
+      "tronco": [
+       [
+        200,
+        300,
+        0,
+        0.75,
+        0
+       ]
+      ]
+     }
+    },
+    "andar_esq": {
+     "arq": "gato/andar_esq.webp",
+     "frames": 25,
+     "cols": 8,
+     "fps": 16.7,
+     "loop": true,
      "ancoras": {
       "cabeca": [
        [
